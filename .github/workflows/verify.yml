@@ -1,0 +1,34 @@
+name: Verify certificates
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Which checks should run?
+        required: true
+        type: choice
+        options:
+          - example
+          - full
+        default: example
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    defaults:
+      run:
+        working-directory: anc/verification
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Check archived files
+        run: sha256sum -c SHA256SUMS
+      - name: Replay one tree in Python
+        run: python3 read_pair.py
+      - name: Run all eight groups
+        if: inputs.mode == 'full'
+        run: python3 run.py --jobs 2

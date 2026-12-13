@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+type: software
+message: "Please cite this verification package together with the accompanying paper."
+title: "Verification code for Seven-colouring graphs with no induced six-vertex path and no four-clique"
+authors:
+  - family-names: "Zabrzeski"
+    given-names: "Jakub"
+    affiliation: "Adam Mickiewicz University, Poznań, Poland"
+version: "1.0.0"
+keywords:
+  - graph colouring
+  - induced paths
+  - computational proofs

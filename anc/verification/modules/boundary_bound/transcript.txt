@@ -1,0 +1,137 @@
+
+>>> 01_palettes/reproduce.py --audit
+80 non-isomorphic critical bases. Unique triangle-free Grötzsch graph does not admit a cover.
+Bases: [13, 22, 24, 33, 46, 47, 51, 57, 58, 59, 62] orbits: 15 labelled covers: 32 palettes: 27 individual: {56: 1, 57: 1, 63: 1, 66: 1, 69: 1, 70: 1, 78: 1, 83: 1, 84: 1, 85: 1, 86: 1, 87: 13, 88: 1, 89: 1, 94: 1}
+
+>>> 05_reduction_to_24/check77.py 01_palettes --audit
+OK: 2 explicit induced copies of catalogue graph 24; one verified seven-palette for all 64 remaining types.
+
+>>> 07_extra_base_7/main.py --audit
+split: [0, 1, 3] required: [27, 835, 1212, 0]
+frame 22 palettes 56
+frame 25 palettes 88
+frame 26 palettes 1260
+OK 1417
+
+>>> 08_base_8/validate.py 01_palettes --audit
+OK: 176 dziedzin, 174 bezposrednio, 2 redukcje przez 4 pozycje, 182 palety. Indeks podstawy = 8; pokrycie = 62.
+
+>>> 09_base_11/proof.py --base=01_palettes --audit
+covers 64/65, possible supports 608 immediate / split [533, 75] palettes 683
+
+>>> 10_thresholds_and_neighbourhoods/check_thresholds.py --audit
+10 one palette; 15 maximal marker neighbourhoods
+13 6 palettes; 331 maximal threshold cliques
+16 67 palettes; 84 maximal threshold cliques
+22 one palette; 40 maximal marker neighbourhoods
+23 22 palettes; 1090 maximal threshold cliques
+25 one palette; 23 maximal marker neighbourhoods
+26 one palette; 39 maximal marker neighbourhoods
+Labelled covers: [10, 11, 12, 13, 14, 15, 16, 22, 23, 24, 25, 26, 27, 30, 33, 36, 38, 39]
+
+>>> 11_mixed_palette/check_mixed.py 01_palettes --audit
+Grötzsch: 16 śladów; 40 krawędzi; każde antyotoczenie krawędzi ma Δ≤1.
+F2, pokrycie 10, z=3: Q=20 R=19; znaczniki: [(0, '+', 8), (1, '+', 8), (12, '-', 10), (18, '+', 4), (96, '+', 4)]
+F2, pokrycie 17, z=0: Q=28 R=20; znaczniki: [(0, '+', 8), (7, '-', 6), (12, '+', 2), (18, '+', 4), (32, '+', 8), (65, '-', 14)]
+F3, pokrycie 21, z=0: Q=32 R=21; znaczniki: [(0, '+', 8), (2, '+', 4), (4, '+', 8), (9, '-', 10), (16, '+', 8), (65, '-', 6), (96, '+', 4)]
+F15, pokrycie 67, z=7: Q=37 R=23; znaczniki: [(0, '+', 8), (2, '+', 8), (8, '+', 4), (16, '+', 8), (224, '-', 10), (261, '+', 4), (384, '-', 14)]
+F18, pokrycie 68, z=7: Q=31 R=23; znaczniki: [(0, '+', 8), (2, '+', 8), (16, '+', 8), (65, '+', 4), (168, '-', 10), (260, '+', 4), (384, '-', 14)]
+F25, pokrycie 76, z=8: Q=25 R=24; znaczniki: [(0, '+', 8), (28, '+', 4), (32, '+', 8), (67, '+', 1), (261, '-', 13), (384, '-', 14)]
+OK: 6 pokryć, bez wykluczenia innych podstaw, bez założenia χ(D)≤4.
+
+>>> 12_base_2/validate.py 01_palettes --audit
+OK: F2/18, 19, 20; 278 dziedzin maksymalnych, 307 palet, 7 zakazow dodatkowych.
+
+>>> 13_base_6/condition.py --base=01_palettes --audit
+rep 29 domains 3789 direct 3775 split 14 palettes 3803
+
+>>> 13_base_6/split.py --base=01_palettes --audit
+rep 28 domains 86 direct / C5 leaves / bip leaves / splits [44, 84, 48, 6] palettes 176
+
+>>> 13_base_6/six.py --base=01_palettes --audit
+rep 43 with additional markers 24,36: domains 162 direct / split by type {0: 152, 39: 10, 25: 0, 41: 0} palettes checked 172
+
+>>> 13_base_6/full43.py --base=01_palettes --audit
+extra [] domains 245 checked 290
+extra [44] domains 367 checked 367
+extra [48] domains 53 checked 68
+extra [49] domains 53 checked 70
+extra [50] domains 53 checked 68
+extra [44, 48] domains 0 checked 0
+extra [44, 49] domains 0 checked 0
+extra [44, 50] domains 13 checked 13
+rep43: domains 784 direct 756 leaves 876 deepest index 4
+
+>>> 14_wheel/obstruction_D.py 01_palettes --audit
+cover=3, extra=[12], masks=23, tested=80, surviving=0, nodes=42602, max=9396
+cover=18, extra=[], masks=21, tested=80, surviving=0, nodes=97238, max=7137
+
+>>> 14_wheel/five.py 01_palettes --audit
+pair 1 2 D traces 29 same-trace edge candidates 8 different traces or splitters 0
+pair 8 9 D traces 28 same-trace edge candidates 8 different traces or splitters 0
+OK: 23 ordinary types, 7 marker traces, 11 four-color palettes, 12 six-color palettes
+
+>>> 14_wheel/four.py 01_palettes --audit
+OK: 31 U types, 30 marker supports, 82 maximal domains; palettes: {4: 46, 5: 42, 6: 8}
+
+>>> 16_distinguishing/check0.py 01_palettes --audit
+trace 0 splitters [35] witnesses [(10, 3), (12, 3), (60, 3), (63, 3)]
+trace 1 splitters [35] witnesses []
+trace 6 splitters [35] witnesses []
+trace 24 splitters [35] witnesses []
+anchor 32 supports 16 max costs 2 3 3
+anchor 44 supports 18 max costs 2 3 3
+passed, palettes 34
+
+>>> 17_trace12/check_k12.py 01_palettes --audit
+Wykluczone przez C5: [13, 20, 25, 26, 31, 32, 36, 37, 38, 39, 40]
+Dodatkowy sąsiad znacznika przy C: [(35, 2)]
+Ślady typu 35 na P3: [0, 2, 5]
+Znacznik 41 ślad 0 : [4, 5, 6]
+Znacznik 42 ślad 1 : [4, 6]
+Znacznik 43 ślad 6 : [2, 4, 5]
+Znacznik 44 ślad 12 : [2, 5, 7]
+Znacznik 45 ślad 24 : [1, 2]
+Znacznik 46 ślad 32 : [5, 6, 7]
+Znacznik dotykający C: [3, 4, 6]
+OK — 1 paleta, 51 typów zwykłych.
+
+>>> 18_trace32/check32.py 01_palettes --audit
+Orbit [0, 1, 2, 4, 7]
+K32 nonbipartite, K12 bipartite: 103 maximal old supports, 76 verified palettes.
+
+>>> 19_bipartite/validate.py 01_palettes --audit
+F1/0: bipartite K12,K32; 74 reductions, 114 supports, 118 palettes OK
+
+>>> 15_overlapping_traces/stage1.py 01_palettes --audit
+78 0 {}
+79 2 {39: {(49, 3), (44, 3)}}
+80 3 {}
+81 6 {}
+82 12 {39: {(34, 3)}}
+83 17 {39: {(34, 3)}}
+84 24 {}
+K and witness: 12 34 27 OK
+K and witness: 17 34 27 OK
+K and witness: 2 44 156 OK
+K and witness: 2 49 156 OK
+
+>>> 15_overlapping_traces/finish.py 01_palettes --audit
+Pokrycie 3, trzy przekątne. Nośniki: 688
+Niemożliwe trójki: 2094 wykluczenia krawędzi w trójkach: 3908
+Węzły w pliku: 11666 ; odcięcia, rozgałęzienia, kontrole palet: [34, 5730, 6081]
+OK: pokrycie 3, dokładnie trzy przekątne, po poprzednim etapie i wykluczeniu F2, F5, F6, F8.
+
+>>> covers.py --audit
+01 : [56, 57, 63, 66, 69, 70, 78, 83, 84, 85, 86, 87, 88, 89, 94] -> 32 / 95 | 11 / 22
+05 : [77] -> 33 / 95 | 11 / 22
+07 : [54] -> 35 / 95 | 12 / 22
+08+09 : [62, 64] -> 38 / 95 | 14 / 22
+10 : [10, 13, 16, 22, 23, 25, 26] -> 56 / 95 | 15 / 22
+11 : [17, 21, 67, 68, 76] -> 61 / 95 | 19 / 22
+12 : [18] -> 64 / 95 | 20 / 22
+13 : [28, 29, 43] -> 85 / 95 | 21 / 22
+16-19 : [0] -> 90 / 95 | 21 / 22
+14+15 : [3] -> 95 / 95 | 22 / 22
+All covered bases: [1, 2, 3, 5, 6, 7, 8, 11, 13, 15, 18, 22, 24, 25, 33, 46, 47, 51, 57, 58, 59, 62]
+Wszystkie wskazane testy ukończone.

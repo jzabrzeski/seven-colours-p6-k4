@@ -1,0 +1,76 @@
+> python3 verify.py --audit --out ./verify_U0
+model 32767, positions 15, palettes 4240, signatures 269331
+phase 0: 2778 structural orbits; 1250 possible blockers; 89795 labelled; 3 left
+phase 1: 3 structural orbits; 1 possible blockers; 20 labelled; 0 left
+PASS
+model 65535, positions 16, palettes 4760, signatures 272792
+phase 0: 268 structural orbits; 114 possible blockers; 72672 labelled; 0 left
+PASS
+model 16383, positions 14, palettes 3568, signatures 230354
+phase 0: 5093 structural orbits; 2432 possible blockers; 87774 labelled; 8 left
+phase 1: 8 structural orbits; 4 possible blockers; 52 labelled; 0 left
+PASS
+model 28671, positions 14, palettes 2556, signatures 290779
+phase 0: 12985 structural orbits; 7848 possible blockers; 146870 labelled; 3 left
+phase 1: 3 structural orbits; 0 possible blockers; 0 labelled; 0 left
+PASS
+model 8191, positions 13, palettes 2184, signatures 205574
+phase 0: 17559 structural orbits; 10726 possible blockers; 107213 labelled; 6 left
+phase 1: 6 structural orbits; 2 possible blockers; 8 labelled; 0 left
+PASS
+model 15871, positions 13, palettes 2016, signatures 258229
+phase 0: 30984 structural orbits; 20758 possible blockers; 155313 labelled; 4 left
+phase 1: 4 structural orbits; 0 possible blockers; 0 labelled; 0 left
+PASS
+model 7167, positions 12, palettes 1118, signatures 187958
+phase 0: 43828 structural orbits; 32425 possible blockers; 125633 labelled; 12 left
+phase 1: 12 structural orbits; 7 possible blockers; 22 labelled; 0 left
+PASS
+model 7135, positions 11, palettes 80, signatures 142542
+phase 0: 13254 structural orbits; 9748 possible blockers; 95537 labelled; 20 left
+phase 1: 20 structural orbits; 15 possible blockers; 110 labelled; 1 left
+phase 2: 1 structural orbits; 1 possible blockers; 10 labelled; 0 left
+PASS
+> python3 verify.py --audit --out ./verify_U1
+cycle 32767 750
+model 32767, positions 15, palettes 4240, signatures 269331
+phase 0: 2778 structural orbits; 1250 possible blockers; 89795 labelled; 3 left
+phase 1: 3 structural orbits; 1 possible blockers; 20 labelled; 0 left
+PASS
+cycle 65535 400
+model 65535, positions 16, palettes 4760, signatures 272792
+phase 0: 268 structural orbits; 114 possible blockers; 72672 labelled; 0 left
+PASS
+cycle 16383 1100
+model 16383, positions 14, palettes 3568, signatures 230354
+phase 0: 5093 structural orbits; 2432 possible blockers; 87774 labelled; 8 left
+phase 1: 8 structural orbits; 4 possible blockers; 52 labelled; 0 left
+PASS
+cycle 28671 1180
+model 28671, positions 14, palettes 2556, signatures 290779
+phase 0: 12985 structural orbits; 7848 possible blockers; 146870 labelled; 3 left
+phase 1: 3 structural orbits; 0 possible blockers; 0 labelled; 0 left
+PASS
+cycle 8191 1530
+model 8191, positions 13, palettes 2184, signatures 205574
+phase 0: 17559 structural orbits; 10726 possible blockers; 107213 labelled; 6 left
+phase 1: 6 structural orbits; 2 possible blockers; 8 labelled; 0 left
+PASS
+cycle 15871 1830
+model 15871, positions 13, palettes 2016, signatures 258229
+phase 0: 30984 structural orbits; 20758 possible blockers; 155313 labelled; 4 left
+phase 1: 4 structural orbits; 0 possible blockers; 0 labelled; 0 left
+PASS
+cycle 7167 2480
+model 7167, positions 12, palettes 1118, signatures 187958
+phase 0: 43828 structural orbits; 32425 possible blockers; 125633 labelled; 12 left
+phase 1: 12 structural orbits; 7 possible blockers; 22 labelled; 0 left
+PASS
+cycle 7135 4470
+model 7135, positions 11, palettes 80, signatures 142542
+phase 0: 13254 structural orbits; 9748 possible blockers; 95537 labelled; 20 left
+phase 1: 20 structural orbits; 15 possible blockers; 110 labelled; 1 left
+phase 2: 1 structural orbits; 1 possible blockers; 10 labelled; 0 left
+PASS
+PASS: stable
+All requested checks passed.

@@ -1,0 +1,107 @@
+> python3 check.py --audit
+2 324 {'palettes': 1782, 'bases': 324, 'branches': 1458}
+5 14 {'palettes': 1844, 'bases': 338, 'branches': 1506}
+7 76 {'palettes': 1980, 'bases': 414, 'branches': 1566}
+8 144 {'palettes': 2124, 'bases': 558, 'branches': 1566}
+11 60 {'palettes': 2184, 'bases': 618, 'branches': 1566}
+12 72 {'palettes': 2282, 'bases': 690, 'branches': 1592}
+13 224 {'palettes': 2734, 'bases': 914, 'branches': 1820}
+14 44 {'palettes': 2778, 'bases': 958, 'branches': 1820}
+15 20 {'palettes': 2798, 'bases': 978, 'branches': 1820}
+18 12 {'palettes': 2810, 'bases': 990, 'branches': 1820}
+21 132 {'palettes': 2942, 'bases': 1122, 'branches': 1820}
+22 544 {'palettes': 3486, 'bases': 1666, 'branches': 1820}
+23 524 {'palettes': 4358, 'bases': 2190, 'branches': 2168}
+24 336 {'palettes': 4908, 'bases': 2526, 'branches': 2382}
+25 112 {'palettes': 5020, 'bases': 2638, 'branches': 2382}
+26 12 {'palettes': 5032, 'bases': 2650, 'branches': 2382}
+28 104 {'palettes': 5136, 'bases': 2754, 'branches': 2382}
+29 24 {'palettes': 5180, 'bases': 2778, 'branches': 2402}
+30 24 {'palettes': 5204, 'bases': 2802, 'branches': 2402}
+31 8 {'palettes': 5212, 'bases': 2810, 'branches': 2402}
+32 36 {'palettes': 5248, 'bases': 2846, 'branches': 2402}
+33 160 {'palettes': 5408, 'bases': 3006, 'branches': 2402}
+38 14 {'palettes': 5422, 'bases': 3020, 'branches': 2402}
+39 6 {'palettes': 5428, 'bases': 3026, 'branches': 2402}
+41 10 {'palettes': 5438, 'bases': 3036, 'branches': 2402}
+43 28 {'palettes': 5466, 'bases': 3064, 'branches': 2402}
+44 52 {'palettes': 5518, 'bases': 3116, 'branches': 2402}
+45 20 {'palettes': 5538, 'bases': 3136, 'branches': 2402}
+46 52 {'palettes': 5590, 'bases': 3188, 'branches': 2402}
+47 48 {'palettes': 5638, 'bases': 3236, 'branches': 2402}
+50 16 {'palettes': 5654, 'bases': 3252, 'branches': 2402}
+52 12 {'palettes': 5666, 'bases': 3264, 'branches': 2402}
+53 28 {'palettes': 5694, 'bases': 3292, 'branches': 2402}
+54 4 {'palettes': 5698, 'bases': 3296, 'branches': 2402}
+55 4 {'palettes': 5702, 'bases': 3300, 'branches': 2402}
+56 16 {'palettes': 5718, 'bases': 3316, 'branches': 2402}
+57 50 {'palettes': 5768, 'bases': 3366, 'branches': 2402}
+58 20 {'palettes': 5788, 'bases': 3386, 'branches': 2402}
+59 44 {'palettes': 5832, 'bases': 3430, 'branches': 2402}
+60 8 {'palettes': 5840, 'bases': 3438, 'branches': 2402}
+61 12 {'palettes': 5852, 'bases': 3450, 'branches': 2402}
+62 20 {'palettes': 5872, 'bases': 3470, 'branches': 2402}
+70 4 {'palettes': 5876, 'bases': 3474, 'branches': 2402}
+72 4 {'palettes': 5880, 'bases': 3478, 'branches': 2402}
+OK {'palettes': 5880, 'bases': 3478, 'branches': 2402}
+> python3 direct.py
+checked 500 3584000
+checked 1000 10938368
+checked 1500 25274368
+checked 2000 39610368
+checked 2500 53946368
+checked 3000 73959424
+OK 3478 bases 104581120 type masks 2402 branches 5880 palettes
+PASS: prime
+> python3 verify.py --audit
+271 private traces; all three trace relations verified.
+missing: one cycle 27 -> 22
+missing: 2256 labelled; 298 orbits; {'noW': 270, 'D5': 27} ; unresolved local descriptions 1
+Last frame: changing the second named cycle requires intersection sizes 1 and 2 for the same set.
+joined: one cycle 47 -> 30
+joined: 272 labelled; 21 orbits; {'D5': 17, 'N3': 4} ; unresolved local descriptions 0
+One missing block and both universal shores: 27 one-cycle frames, 2 admit a vertex missing z and seeing all 4 private anchors; neither admits W.
+All checks passed.
+> python3 verify.py --audit --workers 4
+Two cycles: 55911 labelled descriptions; 7108 orbits.
+Within-block P4: none. Four boundary pairs: 461; two extra cycles separately: 86.
+Pair consistency: 86 -> 85 -> 85; 185 rooted descriptions.
+Explicit palettes: 178 descriptions and 7878 type masks.
+8 1 10 0 5 : 19 -> 0
+8 5 10 0 5 : 21 -> 0
+8 5 10 4 1 : 17 -> 0
+10 5 10 0 5 : 27 -> 0
+10 5 10 1 4 : 19 -> 0
+10 5 18 1 4 : 15 -> 0
+10 5 18 4 1 : 19 -> 0
+OK: all four-or-more-block descriptions covered; no order bound on the input graph.
+> python3 three_groups.py --audit
+Q: 528 pairs -> (5,5) (5,31) (7,7) (7,29) (7,31) (29,29) (29,31) (31,31)
+One obstruction: traces 0,3,7,11,12,13,14,15; 3 and 12 cannot coexist.
+3,3:10 3,7:0 3,12:0 3,13:0 3,15:0 
+7,3:0 7,7:0 7,12:0 7,13:0 7,15:0 
+12,3:0 12,7:0 12,12:10 12,13:0 12,15:0 
+13,3:0 13,7:0 13,12:0 13,13:0 13,15:0 
+15,3:0 15,7:0 15,12:0 15,13:0 15,15:0 
+All checks passed.
+One cycle: 27 frames; 23 survive the first W test; 43 two-centre descriptions.
+Descriptions allowing each contact: {'eP': 20, 'sP': 18}
+Extensions tested by contact: {'eA': 6, 'eB': 6, 'eP': 25, 'sA': 8, 'sB': 8, 'sP': 71}
+Two incomparable supports: 4 frames, all 4 exclude W at both centres.
+All three-group checks passed.
+> python3 validate.py --audit --labelled
+Clebsch: [(1, 10), (2, 5), (7, 13), (11, 14), (12, 15)] (a matching); traces and extra positions: OK
+pairs 0: 361 456 456 84331; unilateral 0
+pairs 1: 150 154 154 55453; unilateral 0
+pairs 2: 150 154 154 55453; unilateral 0
+cell 0 0: 7 -> 0
+cell 1 0: 1 -> 0
+cell 1 1: 5 -> 0
+cell 2 0: 1 -> 0
+grid 00: 150 150 0 0
+grid 01: 154 154 4 0
+grid 10: 154 154 4 0
+grid 11: 55453 55453 5912 0
+OK
+PASS: six
+All requested checks passed.
