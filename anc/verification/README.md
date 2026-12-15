@@ -1,6 +1,6 @@
-# Seven-colouring graphs with no induced six-vertex path and no four-clique
+# The maximum chromatic number of (P₆,K₄)-free graphs
 
-**Jakub Zabrzeski · Companion to the manuscript of 12 December 2026**
+**Jakub Zabrzeski · Companion to the manuscript of 15 December 2026**
 
 This is the verification package for the finite parts of the proof. No graph of unknown order has to be provided. The programs work with fixed induced bases, types on these bases, and certificates. Section 4 explains why testing a list of types can prove an assertion for arbitrarily large graphs. The arguments determining which lists must be tested are in the paper.
 

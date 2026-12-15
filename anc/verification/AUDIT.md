@@ -1,6 +1,6 @@
 # From the proof to the programs
 
-Reading guide to *Seven-colouring graphs with no induced six-vertex path and no four-clique*. Paths are relative to `anc/verification/`. For a clean run see [README.md](README.md). Each heading below is a task name accepted by `python3 run.py`.
+Reading guide to *The maximum chromatic number of (P₆,K₄)-free graphs*. Paths are relative to `anc/verification/`. For a clean run see [README.md](README.md). Each heading below is a task name accepted by `python3 run.py`.
 
 ## Where to start
 

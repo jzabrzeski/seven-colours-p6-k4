@@ -1,6 +1,6 @@
-# Seven-colouring graphs with no induced six-vertex path and no four-clique
+# The maximum chromatic number of (P₆,K₄)-free graphs
 
-**Jakub Zabrzeski** · Verification code and certificates for the manuscript of 12 December 2026.
+**Jakub Zabrzeski** · Verification code and certificates for the manuscript of 15 December 2026.
 
 To **check the computations**, run this command in the directory containing this README:
 
