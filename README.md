@@ -1,6 +1,6 @@
 # The maximum chromatic number of (P₆,K₄)-free graphs
 
-**Jakub Zabrzeski** · Verification code and certificates for the manuscript of 15 December 2026.
+**Jakub Zabrzeski** · Verification code and certificates for [arXiv:2612.27523](https://arxiv.org/abs/2612.27523).
 
 To **check the computations**, run this command in the directory containing this README:
 
